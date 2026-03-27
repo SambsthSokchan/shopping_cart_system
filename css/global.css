@@ -1,0 +1,73 @@
+/* 
+    Global stylesheet for the Shopping Cart System
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+.page-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.page-padding {
+    padding: 40px 20px;
+}
+
+.main-container {
+    max-width: 1400px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+/* Global Navigation */
+h2 { 
+    text-align: center; 
+    margin-bottom: 40px; 
+    font-weight: 700; 
+    font-size: 32px; 
+    background: linear-gradient(to right, #60a5fa, #c084fc); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+.nav { 
+    background: rgba(255, 255, 255, 0.05); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 20px 30px; 
+    border-radius: 16px;
+    margin-bottom: 40px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.nav a { 
+    color: #8b5cf6; 
+    text-decoration: none; 
+    font-weight: 500; 
+    margin-left: 20px; 
+    transition: color 0.3s; 
+}
+.nav a:hover { 
+    color: #a78bfa; 
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
